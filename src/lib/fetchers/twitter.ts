@@ -36,7 +36,7 @@ async function fetchFromRSSHub(): Promise<Parser.Output<Parser.Item> | null> {
     const url = `${instance}/twitter/keyword/${encodeURIComponent(AI_KEYWORDS.join(" OR "))}`;
     try {
       console.log(`[Twitter/RSSHub] Trying ${instance}...`);
-      const res = await axios.get(url, { timeout: 15000, headers });
+      const res = await axios.get(url, { timeout: 30000, headers });
       const feed = await rssParser.parseString(res.data);
       if (feed.items && feed.items.length > 0) {
         console.log(`[Twitter/RSSHub] Success from ${instance}, got ${feed.items.length} items`);

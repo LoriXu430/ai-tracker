@@ -1,124 +1,17 @@
 {
-  "lastUpdated": "2026-05-05T10:00:18.785Z",
+  "lastUpdated": "2026-05-12T10:04:24.797Z",
   "items": [
     {
-      "id": "web-traffic-openai.com-2026-05-05",
-      "source": "web-traffic",
-      "title": "OpenAI (openai.com) 流量数据",
-      "content": "月访问量: 203.7M | 全球排名: #212 | 跳出率: 60.91% | 页面/访问: 2.5 | 平均时长: 00:02:02",
-      "url": "https://www.similarweb.com/website/openai.com/",
-      "author": "SimilarWeb",
-      "timestamp": "2026-05-05T10:00:17.850Z",
-      "metrics": {
-        "monthlyVisits": 203700000,
-        "bounceRate": 60.91,
-        "pagesPerVisit": 2.5,
-        "avgVisitDuration": "00:02:02"
-      }
-    },
-    {
-      "id": "web-traffic-claude.ai-2026-05-05",
-      "source": "web-traffic",
-      "title": "Claude (Anthropic) (claude.ai) 流量数据",
-      "content": "月访问量: 613.7M | 全球排名: #73 | 跳出率: 26.01% | 页面/访问: 4.3 | 平均时长: 00:05:59",
-      "url": "https://www.similarweb.com/website/claude.ai/",
-      "author": "SimilarWeb",
-      "timestamp": "2026-05-05T10:00:10.931Z",
-      "metrics": {
-        "monthlyVisits": 613700000,
-        "bounceRate": 26.01,
-        "pagesPerVisit": 4.3,
-        "avgVisitDuration": "00:05:59"
-      }
-    },
-    {
-      "id": "ph-1138556",
+      "id": "ph-1142757",
       "source": "producthunt",
-      "title": "Privocio - STT for AI Agents ",
-      "content": "Fixed costs and private Voice to Text for AI Agents",
-      "url": "https://www.producthunt.com/products/privocio-stt-for-ai-agents?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "Greene Comply",
+      "content": "Control layer for agent spending",
+      "url": "https://www.producthunt.com/products/greene-comply?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/9c36048f-eefd-4f48-9eeb-ec3c8081ab0e.png?auto=format",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/d5eec61b-7b7a-444d-9d23-c860a49964e9.png?auto=format",
       "tags": [
-        "API",
-        "Artificial Intelligence",
-        "Audio"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 0
-      }
-    },
-    {
-      "id": "ph-1139258",
-      "source": "producthunt",
-      "title": "Nexus Document Parser",
-      "content": "AI scoring & rewriting for Resumes, Papers & Reports",
-      "url": "https://www.producthunt.com/products/nexus-document-parser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/1dca9d7d-cf6e-4201-ad8f-3c1e54ef77cf.png?auto=format",
-      "tags": [
-        "Hiring",
-        "Education",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1132747",
-      "source": "producthunt",
-      "title": "Divee.AI",
-      "content": "Your articles now answer reader questions",
-      "url": "https://www.producthunt.com/products/divee-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/23738450-e192-4ba5-844a-da91ed206b3e.png?auto=format",
-      "tags": [
-        "Analytics",
-        "Marketing",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1139156",
-      "source": "producthunt",
-      "title": "MindBloom: Smarter Journaling with AI",
-      "content": "Turn your thoughts into clarity with AI journaling",
-      "url": "https://www.producthunt.com/products/mindbloom-smarter-journaling-with-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/02cdca5c-e609-4349-902c-3ee6b4a8cd8e.png?auto=format",
-      "tags": [
-        "Android",
-        "Health & Fitness",
-        "Productivity",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1136030",
-      "source": "producthunt",
-      "title": "AIRankCite",
-      "content": "Track where AI mentions your SaaS across Reddit and forums",
-      "url": "https://www.producthunt.com/products/airankcite?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/0faf5522-f07a-40b2-8927-9d09f1fb8257.jpeg?auto=format",
-      "tags": [
-        "SEO",
+        "Fintech",
         "SaaS",
         "Artificial Intelligence"
       ],
@@ -128,14 +21,263 @@
       }
     },
     {
-      "id": "ph-1138534",
+      "id": "ph-1142755",
       "source": "producthunt",
-      "title": "Venpa AI",
-      "content": "Enterprise Bottlenecks to Engineering Elegance",
-      "url": "https://www.producthunt.com/products/venpa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "ColorSense",
+      "content": "Free AI color palette generator from any photo",
+      "url": "https://www.producthunt.com/products/colorsense?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/16421a8c-c977-4019-83d0-4ac2ce3b6319.png?auto=format",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/8e98e8f5-98ce-4802-8ae8-8813bd728983.svg?auto=format",
+      "tags": [
+        "Design Tools",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144399",
+      "source": "producthunt",
+      "title": "AI Anime Pro",
+      "content": "Create Anime Art, Characters, Avatars & Manga Visuals",
+      "url": "https://www.producthunt.com/products/ai-anime-pro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/745c5357-9985-43d9-a32b-b89a5d2902e2.webp?auto=format",
+      "tags": [
+        "Design Tools",
+        "Art",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144393",
+      "source": "producthunt",
+      "title": "MindMilker",
+      "content": "Stress-Test Your thinking, Be innovative",
+      "url": "https://www.producthunt.com/products/mindmilker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/84f6da21-b9c7-43ad-861a-9f275365b76a.x-icon?auto=format",
+      "tags": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144367",
+      "source": "producthunt",
+      "title": "Cobrai",
+      "content": "AI retention intelligence ",
+      "url": "https://www.producthunt.com/products/cobrai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/502f2ced-7b91-42c9-ad7c-b535fd253253.jpeg?auto=format",
+      "tags": [
+        "Analytics",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144342",
+      "source": "producthunt",
+      "title": "TDo",
+      "content": "Your AI team that executes — not just assists",
+      "url": "https://www.producthunt.com/products/tdo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/1364fd31-486a-4d52-ba8d-cc370fd1db19.png?auto=format",
+      "tags": [
+        "Hiring",
+        "Task Management",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144343",
+      "source": "producthunt",
+      "title": "Thalamus AI",
+      "content": "Thalamus: 19-Agent Autonomous AI for Coding & Research",
+      "url": "https://www.producthunt.com/products/thalamus-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/ded9a7ff-101f-410c-b687-9063faf3fc54.png?auto=format",
+      "tags": [
+        "Education",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144337",
+      "source": "producthunt",
+      "title": "Stocker",
+      "content": "Predict, analyse, and act on stocks | powered by ML and AI.",
+      "url": "https://www.producthunt.com/products/stocker-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/656bfe62-6c24-4e3f-ae93-b39c8769390a.png?auto=format",
+      "tags": [
+        "Fintech",
+        "Investing",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144329",
+      "source": "producthunt",
+      "title": "MeetScribe",
+      "content": "Turn messy meeting notes into clear action items instantly",
+      "url": "https://www.producthunt.com/products/meetscribe-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/c00277a1-66b9-4a01-8ade-c4e896026844.png?auto=format",
+      "tags": [
+        "Notes",
+        "Meetings",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "ph-1144325",
+      "source": "producthunt",
+      "title": "Marketing AI Tools - Ai Skynet ",
+      "content": "Discover Industry AI marketing tools for growth & automation",
+      "url": "https://www.producthunt.com/products/marketing-ai-tools-ai-skynet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/aa9698d4-bffd-4c9d-80d1-eef81c74426b.svg?auto=format",
+      "tags": [
+        "Marketing",
+        "SEO",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "ph-1144302",
+      "source": "producthunt",
+      "title": "Haven",
+      "content": "Real estate at the speed of AI",
+      "url": "https://www.producthunt.com/products/haven-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/299b22ca-f1e3-4eef-a737-71e822ed0d36.x-icon?auto=format",
+      "tags": [
+        "Marketing",
+        "Investing",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144300",
+      "source": "producthunt",
+      "title": "VelAI",
+      "content": "Smart AI assistant with real web search & image generation",
+      "url": "https://www.producthunt.com/products/velai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/6c2ed6cc-dcee-414f-91b2-00351bb2073f.png?auto=format",
+      "tags": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144299",
+      "source": "producthunt",
+      "title": "Athen",
+      "content": "AI agent - Multiplatform, secure and the easiest to set up",
+      "url": "https://www.producthunt.com/products/athen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/a30f37ff-e27e-4015-ae04-092d8643b4a0.svg?auto=format",
+      "tags": [
+        "Productivity",
+        "Open Source",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144407",
+      "source": "producthunt",
+      "title": "Vivant .infographics",
+      "content": "Professional infographics from text. Cloud or Local AI.",
+      "url": "https://www.producthunt.com/products/vivant-infographics?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/847df22f-8084-45f0-b3e6-40363f7406fc.png?auto=format",
+      "tags": [
+        "Design Tools",
+        "Artificial Intelligence",
+        "GitHub",
+        "Marketing automation"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144404",
+      "source": "producthunt",
+      "title": "DocuPotion",
+      "content": "Automate your business documents in minutes.",
+      "url": "https://www.producthunt.com/products/docupotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/6ab72ccc-891c-454a-ba1f-6c75176fd465.svg?auto=format",
       "tags": [
         "SaaS",
         "Developer Tools",
@@ -147,14 +289,33 @@
       }
     },
     {
-      "id": "ph-1137296",
+      "id": "ph-1144265",
       "source": "producthunt",
-      "title": "Fikr AI Keyboard",
-      "content": "AI keyboard that fixes your message tone instantly",
-      "url": "https://www.producthunt.com/products/fikr-ai-keyboard?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "F! Insights, an SEO Intelligence Engine",
+      "content": "AI‑powered local SEO intelligence, fully self‑hosted",
+      "url": "https://www.producthunt.com/products/f-insights-an-seo-intelligence-engine?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/811f01be-3e0a-44c5-b223-d2317a17e5ae.png?auto=format",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/ac22bef0-fef4-4d4e-b0cf-b9cac3e0619e.jpeg?auto=format",
+      "tags": [
+        "Marketing",
+        "SEO",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144252",
+      "source": "producthunt",
+      "title": "Makro",
+      "content": "Text expansion + AI rewrite, encrypted end-to-end",
+      "url": "https://www.producthunt.com/products/makro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/9a7ecab4-e619-4161-ba03-97733c3aea94.png?auto=format",
       "tags": [
         "Productivity",
         "Writing",
@@ -166,17 +327,55 @@
       }
     },
     {
-      "id": "ph-1136560",
+      "id": "ph-1144402",
       "source": "producthunt",
-      "title": "Claude Usage Tracker",
-      "content": "A floating widget to track Claude usage limits in real time.",
-      "url": "https://www.producthunt.com/products/claude-usage-tracker-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "Groundr",
+      "content": "Neutralize AI hallucinations via multi-model arbitration.",
+      "url": "https://www.producthunt.com/products/groundr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/a99826ba-888c-495e-a3e2-b44c1e25f253.svg?auto=format",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/7590f139-aab6-4122-bf1f-a38e45608a5c.png?auto=format",
       "tags": [
-        "Productivity",
-        "User Experience",
+        "SaaS",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144428",
+      "source": "producthunt",
+      "title": "DealsForge",
+      "content": "Find best LLM/API deals with live evidence not marketing !",
+      "url": "https://www.producthunt.com/products/dealsforge?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/9aba2048-7061-4e36-b8da-c6bb9035f089.png?auto=format",
+      "tags": [
+        "API",
+        "Open Source",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1144835",
+      "source": "producthunt",
+      "title": "Antonlytics",
+      "content": "Structured memory for AI agents that never forget",
+      "url": "https://www.producthunt.com/products/antonlytics?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-12T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/90bff867-ee77-4d29-8d23-78765142be23.png?auto=format",
+      "tags": [
+        "SaaS",
+        "Developer Tools",
         "Artificial Intelligence",
         "GitHub"
       ],
@@ -186,36 +385,208 @@
       }
     },
     {
-      "id": "ph-1138290",
+      "id": "ph-1143008",
       "source": "producthunt",
-      "title": "LocalHub - Time Machine",
-      "content": "LocalHub is a complete \"Time Machine\" for your code. ",
-      "url": "https://www.producthunt.com/products/localhub-time-machine?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "Looksy AI Outfit Changer",
+      "content": "Try on any outfit with AI in seconds",
+      "url": "https://www.producthunt.com/products/looksy-ai-outfit-changer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/75c4b089-c8dd-40f9-b967-ef901e72e22e.png?auto=format",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/305ebfb1-406b-491f-9e56-4da132e759a1.png?auto=format",
+      "tags": [
+        "Android",
+        "Fashion",
+        "Photography",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1142895",
+      "source": "producthunt",
+      "title": "Reveal Rocket Hub",
+      "content": "AI-Powered Contact Discovery & Lead Reveal Engine",
+      "url": "https://www.producthunt.com/products/reveal-rocket-hub?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/dee96801-a36a-4b34-a666-f12c5e05efce.png?auto=format",
       "tags": [
         "Productivity",
+        "Sales",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1142925",
+      "source": "producthunt",
+      "title": "Life Clock - AI Life Prediction",
+      "content": "helping you cherish the present and plan for the future.",
+      "url": "https://www.producthunt.com/products/life-clock-ai-life-prediction?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/309d8d88-a288-4f1e-afb5-683b10bb946b.png?auto=format",
+      "tags": [
+        "Android",
+        "Artificial Intelligence",
+        "Lifestyle"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1141290",
+      "source": "producthunt",
+      "title": "Pro Thumbnail Inspirations",
+      "content": "Viral thumbnail ideas from your niche",
+      "url": "https://www.producthunt.com/products/thumblifyai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/5b5d97fb-5fac-4577-87a3-c9ae76295702.jpeg?auto=format",
+      "tags": [
+        "Design Tools",
+        "Artificial Intelligence",
+        "YouTube"
+      ],
+      "metrics": {
+        "votes": 8,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1143084",
+      "source": "producthunt",
+      "title": "DESIGN.MD by Parallect",
+      "content": "Generate DESIGN.md from any website URL",
+      "url": "https://www.producthunt.com/products/design-md-by-parallect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/f1f7f2a7-e1e9-4cf7-87d2-0268abac902f.png?auto=format",
+      "tags": [
+        "Design Tools",
         "Developer Tools",
         "Artificial Intelligence"
       ],
       "metrics": {
+        "votes": 6,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1126461",
+      "source": "producthunt",
+      "title": "FailBrief",
+      "content": "AI-powered CI/CD failure analysis for GitHub Actions",
+      "url": "https://www.producthunt.com/products/failbrief?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "Unknown",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/0774a085-064a-49c6-ae69-c28247ccedc3.png?auto=format",
+      "tags": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "ph-1143389",
+      "source": "producthunt",
+      "title": "Lumithyon",
+      "content": "Audit and optimize your 3D models with AI.",
+      "url": "https://www.producthunt.com/products/lumithyon?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/325cd9a5-b983-4e0f-a32b-ad7f8e7604eb.x-icon?auto=format",
+      "tags": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "3D Modeling"
+      ],
+      "metrics": {
         "votes": 0,
         "comments": 1
       }
     },
     {
-      "id": "ph-1134473",
+      "id": "ph-1143204",
       "source": "producthunt",
-      "title": "yourshit.ai",
-      "content": "An AI opinion on your stool for $9",
-      "url": "https://www.producthunt.com/products/yourshit-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "DealSenseMatch",
+      "content": "Find your perfect business partner in minutes using AI",
+      "url": "https://www.producthunt.com/products/dealsensematch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/ebc67f9e-aaa3-403c-9a7c-1bf12715b922.jpeg?auto=format",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/c63eb74a-f823-4dac-9721-de629cb0a716.png?auto=format",
       "tags": [
-        "Health & Fitness",
+        "Sales",
+        "Artificial Intelligence",
+        "Business Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1143007",
+      "source": "producthunt",
+      "title": "Claritee",
+      "content": "Stop guessing. Start deciding.",
+      "url": "https://www.producthunt.com/products/claritee-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/33e068a9-ed80-4b4b-b45c-2842e1e79da4.jpeg?auto=format",
+      "tags": [
         "Productivity",
+        "Artificial Intelligence",
+        "Tech"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1143129",
+      "source": "producthunt",
+      "title": "QuickShield Call Pro",
+      "content": "Most safety apps solve one problem. We Solve them all.",
+      "url": "https://www.producthunt.com/products/quickshield-call-pro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/2443bff8-e95e-410a-b564-d07b5e371972.png?auto=format",
+      "tags": [
+        "Web App",
+        "Artificial Intelligence",
+        "Security"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1143284",
+      "source": "producthunt",
+      "title": "WorldBrowser AI",
+      "content": "Free AI browser built for the developing world",
+      "url": "https://www.producthunt.com/products/worldbrowser-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/44518987-7615-43ac-9125-76ed40a9021e.png?auto=format",
+      "tags": [
+        "Charity & Giving",
+        "Education",
         "Artificial Intelligence"
       ],
       "metrics": {
@@ -224,17 +595,113 @@
       }
     },
     {
-      "id": "ph-1139039",
+      "id": "ph-1143257",
       "source": "producthunt",
-      "title": "RateMyResume",
-      "content": "Get your CV roasted with our brutal AI recruiter 🔥",
-      "url": "https://www.producthunt.com/products/ratemyresume?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "ProposeAI",
+      "content": "AI proposals in 30 seconds",
+      "url": "https://www.producthunt.com/products/proposeai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/8320e18e-ad4d-4422-81a8-8bd329eb0508.png?auto=format",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/e177dd8f-1f06-4775-a8e4-404d407ecfcd.png?auto=format",
       "tags": [
-        "Hiring",
+        "Productivity",
+        "Freelance",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1140090",
+      "source": "producthunt",
+      "title": "aigzero",
+      "content": "Detect AI-generate content, verify facts, and hunmanize.",
+      "url": "https://www.producthunt.com/products/aigzero?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/54762134-405f-4aea-b91c-07b8400a8307.png?auto=format",
+      "tags": [
+        "Education",
         "Artificial Intelligence",
+        "Tech"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1143274",
+      "source": "producthunt",
+      "title": "Colega.IA",
+      "content": "AI copilot for Peruvian teachers aligned with the CNEB",
+      "url": "https://www.producthunt.com/products/colega-ia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/bc85c254-5198-48da-b94a-641a1933f1c8.png?auto=format",
+      "tags": [
+        "Productivity",
+        "Education",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1107694",
+      "source": "producthunt",
+      "title": "Reflekt — The journal that writes back",
+      "content": "Stop journaling into a void.",
+      "url": "https://www.producthunt.com/products/reflekt-the-journal-that-writes-back?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/ad0e7cdc-0213-4e04-bedc-98949e200017.png?auto=format",
+      "tags": [
+        "Writing",
+        "Artificial Intelligence",
+        "Health"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1143244",
+      "source": "producthunt",
+      "title": "Balto. Build",
+      "content": "The editorial AI engine for founders and creators.",
+      "url": "https://www.producthunt.com/products/balto-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/bec8f8fd-72a0-498d-9e29-58b30cfd2778.svg?auto=format",
+      "tags": [
+        "Social Media",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 2,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1142908",
+      "source": "producthunt",
+      "title": "LinkedCraft",
+      "content": "Turn LinkedIn comments into career opportunities",
+      "url": "https://www.producthunt.com/products/linkedcraft?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/887ef96a-c665-42c5-ae34-cec1f43fd576.png?auto=format",
+      "tags": [
+        "Chrome Extensions",
+        "Artificial Intelligence",
+        "LinkedIn",
         "Career"
       ],
       "metrics": {
@@ -243,109 +710,33 @@
       }
     },
     {
-      "id": "ph-1135909",
+      "id": "ph-1143386",
       "source": "producthunt",
-      "title": "DreamCraft",
-      "content": "Transform your dreams into step-by-step AI roadmaps.",
-      "url": "https://www.producthunt.com/products/dreamcraft?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "Auto G-AI Studio - Bulk Automator",
+      "content": "Bulk automate prompts and media runs in Google AI Studio",
+      "url": "https://www.producthunt.com/products/auto-g-ai-studio-bulk-automator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/a732a5bd-3a4c-444b-97fe-1f8005312ee9.png?auto=format",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/82edae31-0c95-428a-8e1d-b67d669afba2.png?auto=format",
       "tags": [
-        "Productivity",
-        "SaaS",
+        "Browser Extensions",
+        "Chrome Extensions",
         "Artificial Intelligence"
       ],
       "metrics": {
         "votes": 0,
-        "comments": 1
+        "comments": 0
       }
     },
     {
-      "id": "ph-1136406",
+      "id": "ph-1141441",
       "source": "producthunt",
-      "title": "Madixo",
-      "content": "AI workspace for clearer startup decisions",
-      "url": "https://www.producthunt.com/products/madixo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "PromptPool",
+      "content": "The prompt library you actually wanted",
+      "url": "https://www.producthunt.com/products/promptpool?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/86509a34-d8cf-4d0b-857b-c092fa43e8ae.x-icon?auto=format",
-      "tags": [
-        "Productivity",
-        "SaaS",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1135549",
-      "source": "producthunt",
-      "title": "StarReply",
-      "content": "AI-powered Google review replies built for trades businesses",
-      "url": "https://www.producthunt.com/products/starreply?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/65bf4b26-0bfe-4874-8e9e-48eb32fa1034.jpeg?auto=format",
-      "tags": [
-        "Productivity",
-        "SaaS",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1137627",
-      "source": "producthunt",
-      "title": "MoodFlow — Aura Companion",
-      "content": "Your AI that flows with your feelings",
-      "url": "https://www.producthunt.com/products/moodflow-aura-companion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/17328d6d-a23a-426a-ae93-16412ac62bd4.png?auto=format",
-      "tags": [
-        "Health & Fitness",
-        "Productivity",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1109178",
-      "source": "producthunt",
-      "title": "Quotio",
-      "content": "Turn freight emails into quotes in seconds",
-      "url": "https://www.producthunt.com/products/quotio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/8feaa99c-4918-4183-8994-172c00b85dcb.jpeg?auto=format",
-      "tags": [
-        "SaaS",
-        "Transportation",
-        "Artificial Intelligence"
-      ],
-      "metrics": {
-        "votes": 0,
-        "comments": 1
-      }
-    },
-    {
-      "id": "ph-1137390",
-      "source": "producthunt",
-      "title": "ContextTree",
-      "content": "Branching AI chats with per-node prompts and models ",
-      "url": "https://www.producthunt.com/products/contexttree?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
-      "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/c58c3568-8324-4bfb-963a-c8119997ba80.svg?auto=format",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/e93a4bbb-2b81-438e-9298-0cc45bbdeb8d.svg?auto=format",
       "tags": [
         "Productivity",
         "Developer Tools",
@@ -357,14 +748,109 @@
       }
     },
     {
-      "id": "ph-1138488",
+      "id": "ph-1142883",
       "source": "producthunt",
-      "title": "BabyLoveGrowth AI",
-      "content": "Rank on AI & Google. 100% autopilot SEO growth",
-      "url": "https://www.producthunt.com/products/babylovegrowth-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "Mesin Cuan Viral Architect",
+      "content": "24/7 autonomous AI video factory for YouTube — open source",
+      "url": "https://www.producthunt.com/products/mesin-cuan-viral-architect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/bbad2584-74d8-49be-b16a-6e6e937506b2.png?auto=format",
+      "timestamp": "2026-05-10T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/307d9375-4ed2-40fe-bc58-75b95bf61872.svg?auto=format",
+      "tags": [
+        "Open Source",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139425",
+      "source": "producthunt",
+      "title": "Prontly",
+      "content": "Prontly is your destination for high quality AI prompts",
+      "url": "https://www.producthunt.com/products/prontly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/6832ac2d-a91a-4398-8542-83f6a43831f4.x-icon?auto=format",
+      "tags": [
+        "Design Tools",
+        "Social Media",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139511",
+      "source": "producthunt",
+      "title": "MindFlow",
+      "content": "Turn overthinking into clarity",
+      "url": "https://www.producthunt.com/products/mindflow-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/7f419ecc-7d25-4c48-bdb3-775e9631065b.gif?auto=format",
+      "tags": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Health"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 2
+      }
+    },
+    {
+      "id": "ph-1135124",
+      "source": "producthunt",
+      "title": "ContentSmartHub 2.O",
+      "content": "Growth Engine for Businesses Too Busy to Market Themselves",
+      "url": "https://www.producthunt.com/products/contentsmarthub-2-o?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/6477ddc9-759d-404d-8d5a-5c2e92135aa7.gif?auto=format",
+      "tags": [
+        "Productivity",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139392",
+      "source": "producthunt",
+      "title": "Chaptrly",
+      "content": "Turn any YouTube video into high-performing content with AI",
+      "url": "https://www.producthunt.com/products/chaptrly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/48474804-76ae-4090-aacd-cba91244fcd4.png?auto=format",
+      "tags": [
+        "SEO",
+        "Artificial Intelligence",
+        "YouTube"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1136773",
+      "source": "producthunt",
+      "title": "Popsight",
+      "content": "Check what ChatGPT says about your brand, from your desktop",
+      "url": "https://www.producthunt.com/products/popsight?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/54b13d74-c0e6-41f0-80f8-763a7131256c.png?auto=format",
       "tags": [
         "Marketing",
         "SEO",
@@ -376,18 +862,18 @@
       }
     },
     {
-      "id": "ph-1139015",
+      "id": "ph-1139116",
       "source": "producthunt",
-      "title": "RPBuddy.ai",
-      "content": "The Ultimate AI RPG Sandbox",
-      "url": "https://www.producthunt.com/products/rpbuddy-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "StudyViaAI",
+      "content": "The Socratic AI tutor for any subject",
+      "url": "https://www.producthunt.com/products/studyviaai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/1e8f91d6-75e0-4099-9300-c67ad80c4b76.png?auto=format",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/f3e2fa3f-83ef-477e-9565-ea7bc4c54d2a.jpeg?auto=format",
       "tags": [
-        "RPGs",
-        "Artificial Intelligence",
-        "Bots"
+        "Productivity",
+        "Education",
+        "Artificial Intelligence"
       ],
       "metrics": {
         "votes": 0,
@@ -395,21 +881,269 @@
       }
     },
     {
-      "id": "ph-1137551",
+      "id": "ph-1136087",
       "source": "producthunt",
-      "title": "WhisperNinja",
-      "content": "Turn your voice into text in any Mac app",
-      "url": "https://www.producthunt.com/products/whisperninja-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "title": "Corpus ",
+      "content": "AI that triages, drafts, and keeps work moving — without you",
+      "url": "https://www.producthunt.com/products/corpus-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
       "author": "[REDACTED]",
-      "timestamp": "2026-05-05T07:01:00Z",
-      "thumbnail": "https://ph-files.imgix.net/9478a6c6-fbb0-4261-a1ed-d044fe5530a4.png?auto=format",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/16612915-2eef-4b32-b9d3-d9b475f7d694.png?auto=format",
       "tags": [
-        "Software Engineering",
+        "Productivity",
+        "Task Management",
         "Artificial Intelligence"
       ],
       "metrics": {
         "votes": 0,
-        "comments": 2
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1140088",
+      "source": "producthunt",
+      "title": "Picmend — Snap a photo, fix what broke",
+      "content": "AI diagnoses anything broken in your home in seconds",
+      "url": "https://www.producthunt.com/products/picmend-snap-a-photo-fix-what-broke?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/7c26519d-e410-4b5d-9503-2e7ebacc0094.png?auto=format",
+      "tags": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Home improvement"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139890",
+      "source": "producthunt",
+      "title": "MyPalMia",
+      "content": "AI Chatbot , AI Companion",
+      "url": "https://www.producthunt.com/products/mypalmia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/56de4940-d3c2-4d82-b1f0-fa010859a9b4.jpeg?auto=format",
+      "tags": [
+        "Fintech",
+        "Artificial Intelligence",
+        "Tech"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139924",
+      "source": "producthunt",
+      "title": "Waves News",
+      "content": "News that fits your life. Simple, focused, and hands free.",
+      "url": "https://www.producthunt.com/products/waves-news?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/f46233f0-24b8-40fd-9623-2e38987d69bc.png?auto=format",
+      "tags": [
+        "Android",
+        "Productivity",
+        "News",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1135252",
+      "source": "producthunt",
+      "title": "MaskPaste",
+      "content": "Mask sensitive text before AI sees it. Restore after.",
+      "url": "https://www.producthunt.com/products/maskpaste?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/b6d44e2c-f599-420d-bbf3-153293d5802d.png?auto=format",
+      "tags": [
+        "Mac",
+        "Privacy",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "ph-1140185",
+      "source": "producthunt",
+      "title": "SorsNow",
+      "content": "Beat betting markets with AI insights",
+      "url": "https://www.producthunt.com/products/sorsnow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/db592dba-e386-4c97-bd83-dd40a87b711f.png?auto=format",
+      "tags": [
+        "Fintech",
+        "Analytics",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139966",
+      "source": "producthunt",
+      "title": "Resume Tailor, Breakthrough Today!",
+      "content": "Saving time, landing interviews sooner.",
+      "url": "https://www.producthunt.com/products/resume-tailor-breakthrough-today?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/765908a7-aa74-4c93-a54e-aa86bce67ffb.png?auto=format",
+      "tags": [
+        "Hiring",
+        "Artificial Intelligence",
+        "Career"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1137963",
+      "source": "producthunt",
+      "title": "ASSISTLY",
+      "content": "All-in-one AI platform for docs, data & intelligence",
+      "url": "https://www.producthunt.com/products/assistly-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/a7b6da7c-028e-4375-b5ca-9c04fe30e6d5.png?auto=format",
+      "tags": [
+        "Productivity",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139674",
+      "source": "producthunt",
+      "title": "Vocago - AI Dictionary & Flashcards",
+      "content": "Master vocabulary effortlessly with personalized AI context.",
+      "url": "https://www.producthunt.com/products/vocago-ai-dictionary-flashcards?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/a231b6ae-615a-48ad-87d1-f1dabd4e9851.png?auto=format",
+      "tags": [
+        "Android",
+        "Education",
+        "Languages",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139418",
+      "source": "producthunt",
+      "title": "Fairshare - AI Bill Splitter",
+      "content": "The free, AI-powered Splitwise alternative. Made in India.",
+      "url": "https://www.producthunt.com/products/fairshare-ai-bill-splitter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/bc8cca83-7b45-49d0-82c1-e464f244b51a.png?auto=format",
+      "tags": [
+        "Android",
+        "Fintech",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "ph-1138858",
+      "source": "producthunt",
+      "title": "Bust Down AI",
+      "content": "Drop a photo. AI puts you in designer drip & luxury scenes.",
+      "url": "https://www.producthunt.com/products/bust-down-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/c00fa227-5cc3-439c-b684-8574422bfd6a.png?auto=format",
+      "tags": [
+        "iOS",
+        "Artificial Intelligence",
+        "Photo editing"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1135208",
+      "source": "producthunt",
+      "title": "PermitIQ",
+      "content": "Generate a complete permit application package in 60 seconds",
+      "url": "https://www.producthunt.com/products/permitiq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/d133fcd8-349b-4216-b1f6-4f263091bf0a.png?auto=format",
+      "tags": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Construction"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1136557",
+      "source": "producthunt",
+      "title": "ScamGuard AI",
+      "content": "Paste any message. Know if it's a scam in seconds",
+      "url": "https://www.producthunt.com/products/scamguard-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/af4428ad-6654-479b-bdf8-a689cc8c8722.png?auto=format",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
+      }
+    },
+    {
+      "id": "ph-1139576",
+      "source": "producthunt",
+      "title": "Yveloxy",
+      "content": "AI chatbots & digital employees for modern businesses",
+      "url": "https://www.producthunt.com/products/yveloxy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Tracker+%28ID%3A+283327%29",
+      "author": "[REDACTED]",
+      "timestamp": "2026-05-06T07:01:00Z",
+      "thumbnail": "https://ph-files.imgix.net/867747cf-1e54-4f59-bf72-06446da094e9.png?auto=format",
+      "tags": [
+        "Productivity",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "metrics": {
+        "votes": 0,
+        "comments": 1
       }
     }
   ]

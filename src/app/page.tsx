@@ -30,6 +30,7 @@ interface FeedItem {
 type TabFilter = "all" | "favorites" | "traffic";
 
 const FAVORITES_KEY = "ai-tracker-favorites";
+const FAVORITES_DATA_KEY = "ai-tracker-favorites-data";
 
 function loadFavorites(): Set<string> {
   if (typeof window === "undefined") return new Set();
@@ -45,6 +46,20 @@ function saveFavorites(ids: Set<string>) {
   localStorage.setItem(FAVORITES_KEY, JSON.stringify([...ids]));
 }
 
+function loadFavoriteItems(): Record<string, FeedItem> {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = localStorage.getItem(FAVORITES_DATA_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveFavoriteItems(data: Record<string, FeedItem>) {
+  localStorage.setItem(FAVORITES_DATA_KEY, JSON.stringify(data));
+}
+
 export default function Home() {
   const [items, setItems] = useState<FeedItem[]>([]);
   const [lastUpdated, setLastUpdated] = useState<string>("");
@@ -52,9 +67,11 @@ export default function Home() {
   const [refreshing, setRefreshing] = useState(false);
   const [activeTab, setActiveTab] = useState<TabFilter>("all");
   const [favorites, setFavorites] = useState<Set<string>>(new Set());
+  const [favoriteItemsData, setFavoriteItemsData] = useState<Record<string, FeedItem>>({});
 
   useEffect(() => {
     setFavorites(loadFavorites());
+    setFavoriteItemsData(loadFavoriteItems());
   }, []);
 
   const toggleFavorite = useCallback((id: string) => {
@@ -62,13 +79,28 @@ export default function Home() {
       const next = new Set(prev);
       if (next.has(id)) {
         next.delete(id);
+        // Remove from stored data
+        setFavoriteItemsData((prevData) => {
+          const nextData = { ...prevData };
+          delete nextData[id];
+          saveFavoriteItems(nextData);
+          return nextData;
+        });
       } else {
         next.add(id);
+        // Save full item data
+        setFavoriteItemsData((prevData) => {
+          const item = items.find((i) => i.id === id);
+          if (!item) return prevData;
+          const nextData = { ...prevData, [id]: item };
+          saveFavoriteItems(nextData);
+          return nextData;
+        });
       }
       saveFavorites(next);
       return next;
     });
-  }, []);
+  }, [items]);
 
   const fetchFeed = useCallback(async () => {
     try {
@@ -100,7 +132,17 @@ export default function Home() {
   };
 
   const filteredItems = (() => {
-    if (activeTab === "favorites") return items.filter((item) => favorites.has(item.id) && item.source !== "web-traffic");
+    if (activeTab === "favorites") {
+      // Merge server items with locally stored favorite items
+      const serverFavItems = items.filter((item) => favorites.has(item.id) && item.source !== "web-traffic");
+      const serverFavIds = new Set(serverFavItems.map((i) => i.id));
+      // Add locally stored items that are missing from server data
+      const localOnlyItems = Object.values(favoriteItemsData)
+        .filter((item) => favorites.has(item.id) && !serverFavIds.has(item.id) && item.source !== "web-traffic");
+      return [...serverFavItems, ...localOnlyItems].sort(
+        (a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime()
+      );
+    }
     return items.filter((item) => item.source !== "web-traffic");
   })();
 
@@ -161,9 +203,10 @@ export default function Home() {
       </div>
 
       {/* Feed */}
-      {activeTab === "traffic" ? (
+      <div className={activeTab === "traffic" ? "" : "hidden"}>
         <TrafficPanel />
-      ) : loading ? (
+      </div>
+      {activeTab !== "traffic" && (loading ? (
         <div className="text-center py-20 text-neutral-500">加载中...</div>
       ) : filteredItems.length === 0 ? (
         <div className="text-center py-16 sm:py-20">
@@ -187,7 +230,7 @@ export default function Home() {
             />
           ))}
         </div>
-      )}
+      ))}
     </main>
   );
 }
